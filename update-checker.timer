@@ -2,7 +2,7 @@
 Description=Auto check for updates
 
 [Timer]
-OnUnitActiveSec=3h
+OnUnitActiveSec=12h
 Persistent=true
 Unit=update-checker.service
 

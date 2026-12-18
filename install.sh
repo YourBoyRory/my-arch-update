@@ -27,3 +27,24 @@ git submodule update --init
 cd update-pamac
 git pull
 sh ./install.sh
+cd ..
+
+while true; do
+  read -r -p "Do you want to install pinentry-askpass for graphical pin entry? (y/n) " answer
+  case "$answer" in
+    [yY])
+      echo "installing pinentry-askpass..."
+      cd pinentry-askpass
+      git pull
+      sh ./install.sh
+      break
+      ;;
+    [nN])
+      echo "Skipping pinentry-askpass."
+      break
+      ;;
+    *)
+      echo "Please enter y or n."
+      ;;
+  esac
+done

@@ -1,3 +1,6 @@
 [submodule "update-pamac"]
 	path = update-pamac
 	url = https://github.com/YourBoyRory/update-pamac.git
+[submodule "pinentry-askpass"]
+	path = pinentry-askpass
+	url = https://github.com/YourBoyRory/pinentry-askpass.git
